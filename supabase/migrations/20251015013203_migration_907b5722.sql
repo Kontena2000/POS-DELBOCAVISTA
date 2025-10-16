@@ -1,0 +1,1 @@
+ALTER TABLE public.venues ADD COLUMN tenant_id UUID REFERENCES public.tenants(id);
